@@ -1,14 +1,14 @@
 # PixelOS-AOSP/android_system_memory_libmeminfo  (gerrit project: PixelOS-AOSP/android_system_memory_libmeminfo)
-    - id: 10506  # Revert "Deprecate IonHeapSize and ProcessSystemIonHeapSize atoms"
+    - id: 11395  # sysmeminfo: Avoid abort when map is missing
 
 # PixelOS-AOSP/android_frameworks_av  (gerrit project: PixelOS-AOSP/android_frameworks_av)
-    - id: 9273  # MediaCodec: Use proper surface when creating PersistentSurface
+    - id: 15093  # libcameraservice: Keep the client package name per device
 
 # PixelOS-AOSP/android_external_zstd  (gerrit project: PixelOS-AOSP/android_external_zstd)
     # (none)
 
 # PixelOS-AOSP/android_vendor_custom  (gerrit project: PixelOS-AOSP/android_vendor_custom)
-    - id: 10551  # config: Inherit Crowdin translation overlays
+    - id: 15101  # pixel: Build SystemUIGoogle and SettingsGoogle
 
 # PixelOS-AOSP/android_bionic  (gerrit project: PixelOS-AOSP/android_bionic)
     # (none)
@@ -17,13 +17,13 @@
     # (none)
 
 # PixelOS-AOSP/android_bootable_recovery  (gerrit project: PixelOS-AOSP/android_bootable_recovery)
-    # (none)
+    - id: 15075  # minadbd: Request sideload blocks ahead of time
 
 # PixelOS-AOSP/android_build  (gerrit project: PixelOS-AOSP/android_build)
-    - id: 9308  # Don't set PRODUCT_ENABLE_UFFD_GC by default
+    - id: 14172  # generic_system: Build the mainline modules from source
 
 # PixelOS-AOSP/android_build_soong  (gerrit project: PixelOS-AOSP/android_build_soong)
-    # (none)
+    - id: 15156  # ui: Skip Android.bp files that phones never use
 
 # PixelOS-AOSP/android_development  (gerrit project: PixelOS-AOSP/android_development)
     # (none)
@@ -59,13 +59,13 @@
     # (none)
 
 # PixelOS-AOSP/android_frameworks_base  (gerrit project: PixelOS-AOSP/android_frameworks_base)
-    - id: 10565  # add a test for the duress password feature
+    - id: 15154  # SystemUI: Fix the empty slot in the landscape screen record settings
 
 # PixelOS-AOSP/android_frameworks_native  (gerrit project: PixelOS-AOSP/android_frameworks_native)
-    - id: 9368  # Do not return glGetString error on desktop GL context
+    - id: 13009  # nativewindow: Don't return a NULL CbCr plane for P010
 
 # PixelOS-AOSP/android_frameworks_opt_telephony  (gerrit project: PixelOS-AOSP/android_frameworks_opt_telephony)
-    - id: 10574  # add IS_FOR_DURESS_WIPE flag to EuiccCardController.resetMemory()
+    - id: 15091  # telephony: Protect the "Do not ask again" receiver
 
 # PixelOS-AOSP/android_hardware_broadcom_libbt  (gerrit project: PixelOS-AOSP/android_hardware_broadcom_libbt)
     # (none)
@@ -83,10 +83,10 @@
     # (none)
 
 # PixelOS-AOSP/android_packages_apps_Updater  (gerrit project: PixelOS-AOSP/android_packages_apps_Updater)
-    - id: 10383  # Updater: push-update: Allow specifying serial number
+    - id: 15070  # Updater: Check package metadata before installing
 
 # PixelOS-AOSP/android_hardware_nxp_nfc  (gerrit project: PixelOS-AOSP/android_hardware_nxp_nfc)
-    # (none)
+    - id: 12650  # Revert "Fix Use-After-Free in NXP NFC HAL timer teardown"
 
 # PixelOS-AOSP/android_hardware_st_nfc  (gerrit project: PixelOS-AOSP/android_hardware_st_nfc)
     # (none)
@@ -95,10 +95,10 @@
     # (none)
 
 # PixelOS-AOSP/android_packages_apps_Settings  (gerrit project: PixelOS-AOSP/android_packages_apps_Settings)
-    - id: 10567  # add duress password management UI
+    - id: 15151  # Settings: Add SSH access to Developer options
 
 # PixelOS-AOSP/android_packages_modules_Bluetooth  (gerrit project: PixelOS-AOSP/android_packages_modules_Bluetooth)
-    # (none)
+    - id: 12985  # btif_av: Don't reconfigure A2DP when the audio context changes
 
 # PixelOS-AOSP/android_packages_modules_Connectivity  (gerrit project: PixelOS-AOSP/android_packages_modules_Connectivity)
     - id: 9517  # NetBpfLoad: Relax 5.10 kernel requirement
@@ -107,7 +107,7 @@
     - id: 9829  # permissions: check verity before using
 
 # PixelOS-AOSP/android_packages_modules_Wifi  (gerrit project: PixelOS-AOSP/android_packages_modules_Wifi)
-    - id: 6759  # WiFi: Allow using custom mac address [1/2]
+    # (none)
 
 # PixelOS-AOSP/android_packages_modules_adb  (gerrit project: PixelOS-AOSP/android_packages_modules_adb)
     # (none)
@@ -116,16 +116,16 @@
     - id: 9591  # CallLog: Get rid of warning
 
 # PixelOS-AOSP/android_packages_services_Telephony  (gerrit project: PixelOS-AOSP/android_packages_services_Telephony)
-    # (none)
+    - id: 12950  # Telephony: Guard RadioInfo activities on non-telephony devices
 
 # PixelOS-AOSP/android_system_bpf  (gerrit project: PixelOS-AOSP/android_system_bpf)
-    - id: 4129  # bpfloader: prog names are only valid on 4.15+
+    # (none)
 
 # PixelOS-AOSP/android_system_chre  (gerrit project: PixelOS-AOSP/android_system_chre)
     # (none)
 
 # PixelOS-AOSP/android_system_core  (gerrit project: PixelOS-AOSP/android_system_core)
-    - id: 10419  # healthd: Reinitialize mChargerNames for every battery update
+    - id: 15008  # init: Leave microdroid out of the spoofed properties
 
 # PixelOS-AOSP/android_system_fs_fs_mgr  (gerrit project: PixelOS-AOSP/android_system_fs_fs_mgr)
     # (none)
@@ -140,14 +140,14 @@
     - id: 9602  # media: update path for vendor specific config files
 
 # PixelOS-AOSP/android_system_netd  (gerrit project: PixelOS-AOSP/android_system_netd)
-    # (none)
+    - id: 15103  # netd: Allow forwarding between OEM networks and Wi-Fi
 
 # PixelOS-AOSP/android_system_sepolicy  (gerrit project: PixelOS-AOSP/android_system_sepolicy)
-    - id: 10575  # add policy for sys.erase_secure_element system property
+    - id: 14966  # sepolicy: Allow hal_graphics_composer to use mediaserver fds
 
 # PixelOS-AOSP/android_system_update_engine  (gerrit project: PixelOS-AOSP/android_system_update_engine)
-    - id: 10386  # Revert "update_engine: remove is_retrofit logic"
+    - id: 14946  # update_engine: Accept a larger super partition
 
 # PixelOS-AOSP/android_system_vold  (gerrit project: PixelOS-AOSP/android_system_vold)
-    - id: 10572  # add API for destroying system DE storage encryption key
+    - id: 10576  # vold: erase adoptable storage keys during duress wipe
 
